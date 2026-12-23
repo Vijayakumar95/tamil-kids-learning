@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — Phase 1 gap completion
+## 2026-12-23 — Phase 1 gap completion
 - Added reusable activity specification template and quality checklist.
 - Added Tamil vocabulary worksheet and content review process.
 - Added parent progress and controls guidance.

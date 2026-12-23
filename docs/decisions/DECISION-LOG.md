@@ -1,0 +1,39 @@
+# Decision Log
+
+Record durable product decisions here. Each entry should include date, decision, rationale, alternatives, implications, and status.
+
+## D-001 — North-star learning objective
+- **Status:** Accepted
+- **Decision:** Help children think, observe, question, reason, and arrive at their own conclusions.
+- **Rationale:** The project is about curiosity and thinking processes, not merely answer selection.
+- **Implication:** Support open-ended tasks and multiple valid approaches.
+
+## D-002 — Learning platform direction
+- **Status:** Accepted
+- **Decision:** Treat this as a calm, Tamil-first, research-led, parent-supported learning platform rather than isolated mini-games.
+- **Implication:** Standards, curriculum, language, accessibility, privacy, and parent guidance precede implementation.
+
+## D-003 — Phase 1 scope
+- **Status:** Accepted
+- **Decision:** Continue research, documentation, standards, and validation planning. Do not implement the game or create hundreds of levels yet.
+- **Implication:** UI design and coding remain later phases.
+
+## D-004 — Calm interaction requirements
+- **Status:** Proposed baseline
+- **Decision:** No timers, speed scoring, streaks, ads, leaderboards, flashing, confetti, or manipulative reward loops. One primary task at a time; gentle feedback; clear session endings.
+
+## D-005 — Voice input
+- **Status:** Accepted for initial direction
+- **Decision:** Do not depend on speech recognition for first-version answers. Keep touch-based response paths.
+
+## D-006 — Privacy posture
+- **Status:** Proposed baseline
+- **Decision:** No account, ads, behavioural tracking, voice recordings, or stored transcripts for first version; prefer local progress and parent reset controls.
+
+## D-007 — Tamil dialect and vocabulary
+- **Status:** Open
+- **Decision needed:** Agree a practical conversational Tamil baseline and document accepted regional/home vocabulary variants with Tamil-speaking reviewers.
+
+## D-008 — Narration technology
+- **Status:** Open
+- **Decision needed:** Compare device TTS and human-recorded narration on intended devices.

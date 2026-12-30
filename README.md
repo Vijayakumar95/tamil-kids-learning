@@ -2,6 +2,17 @@
 
 A calm, Tamil-first, parent-supported learning experience for young children.
 
+## Start here — human and AI agent handoff
+
+- [Agent handoff instructions](AGENTS.md)
+- [Project Principles](docs/PROJECT-PRINCIPLES.md)
+- [Decision Log](docs/decisions/DECISION-LOG.md) and [Open Decisions](docs/decisions/OPEN-DECISIONS.md)
+- [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md)
+- [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md)
+- [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md)
+
+Child-specific observation profiles are not published in this public repository. Use only general, non-identifying design implications in shared project documentation.
+
 ## Purpose
 
 Help children practise thinking, observing, questioning, reasoning, and reaching their own conclusions. This is not an IQ test, a brain-training promise, or a race through levels.
@@ -21,11 +32,11 @@ The platform should offer playful opportunities to develop language, listening, 
 
 ## Current Phase
 
-**Phase 1 — Research, Standards, and Validation Planning**
+**Phase 1 — Research, standards, documentation, and small-scale activity exploration**
 
-The current focus is to establish the educational foundation, define interaction standards, validate Tamil language choices, and observe a small number of activities with children.
+The current focus is to establish the educational foundation, define interaction standards, validate Tamil language choices, and explore a small set of activities with caregiver participation.
 
-No game implementation is authorised within the current phase.
+Six activity families are proposed for informal exploration. They are not validated curriculum or software requirements. No application implementation is authorised yet.
 
 ## Documentation Map
 
@@ -38,6 +49,7 @@ No game implementation is authorised within the current phase.
 
 - [Activity Taxonomy and Progression](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md)
 - [Reusable Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md)
+- [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md)
 
 ### 3. Interaction Standards and Accessibility
 
@@ -56,12 +68,12 @@ No game implementation is authorised within the current phase.
 
 - [Parent Co-play Guide](docs/parent/PARENT-CO-PLAY-GUIDE.md)
 - [Parent Progress and Controls](docs/parent/PARENT-PROGRESS-AND-CONTROLS.md)
+- [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md)
 
 ### 6. Research and Evidence
 
 - [Foundation Research](docs/research/FOUNDATION-RESEARCH.md)
 - [Evidence Register](docs/research/EVIDENCE-REGISTER.md)
-- [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md)
 - [Open Research Questions](docs/research/RESEARCH-QUESTIONS.md)
 
 ### 7. UX and Design
@@ -96,7 +108,7 @@ The project follows a research-first sequence:
 2. Define calm interaction and accessibility standards.
 3. Validate Tamil vocabulary, instructions, and narration.
 4. Define parent participation and privacy expectations.
-5. Observe a small set of activities with children.
+5. Explore a small set of activities with children and caregivers.
 6. Refine activity design based on observations.
 7. Prepare low-fidelity UX prototypes.
 8. Review readiness before starting implementation.
@@ -112,12 +124,12 @@ Before proposing a new activity:
 - Consider accessibility and privacy.
 - Document parent support and an offline equivalent.
 
-Keep research findings, design hypotheses, and family observations separate.
+Keep research findings, design hypotheses, and family observations separate. Do not publish child-specific observation profiles or identifying details in this public repository; share only general, non-identifying design implications.
 
 Do not introduce implementation code while the project remains in Phase 1 unless the project owner explicitly approves a phase change.
 
 ## Status
 
-**Current status: Phase 1 — Research and Documentation**
+**Current status: Phase 1 — Research, documentation, and small-scale activity exploration**
 
-The educational foundation and documentation structure are established. The next priority is validation of a small set of learning activities before UI design and software implementation begin.
+The educational foundation and documentation structure are established. The next priority is informal exploration of the proposed starter activities, followed by appropriate review before UI design and software implementation begin.

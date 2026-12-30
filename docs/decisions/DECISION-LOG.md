@@ -37,3 +37,21 @@ Record durable product decisions here. Each entry should include date, decision,
 ## D-008 — Narration technology
 - **Status:** Open
 - **Decision needed:** Compare device TTS and human-recorded narration on intended devices.
+
+## D-009 — Curiosity as a learning dimension
+- **Status:** Accepted direction; validation pending
+- **Decision:** Treat curiosity as a quality to invite through noticing, wondering, asking, and exploring.
+- **Rationale:** The project values child-led inquiry and questions, not only correct answers.
+- **Implication:** Do not score question frequency or treat it as a measure of ability.
+
+## D-010 — Supported persistence without pressure
+- **Status:** Accepted direction
+- **Decision:** Offer thinking time, replay, hints, a different example, and parent help while keeping pause, skip, and stop valid choices.
+- **Rationale:** Support should help a child re-engage without coercing repeated attempts.
+- **Implication:** Never use completion pressure, penalties, or persistence scores.
+
+## D-011 — Family observations and starter activity exploration
+- **Status:** Proposed; pending exploration and review
+- **Decision:** Use family input only as provisional guidance for exploring six starter activity families; it is not a developmental assessment or broad validation.
+- **Rationale:** Small-scale exploration can identify usability questions but cannot establish general suitability or learning effects.
+- **Implication:** Keep child-specific records private and publish only general, non-identifying design implications. Seek educator and Tamil-language review before broader claims.

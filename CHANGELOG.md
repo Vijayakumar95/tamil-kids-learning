@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30 — Agent handoff and starter activity exploration
+- Added `AGENTS.md` as the continuation/agent entry point.
+- Added the six-family starter activity validation plan.
+- Updated README navigation and Phase 1 status for small-scale activity exploration.
+- Kept child-specific observation details out of this public repository; public guidance now calls for general, non-identifying design implications.
+
 ## 2026-12-23 — Phase 1 gap completion
 - Added reusable activity specification template and quality checklist.
 - Added Tamil vocabulary worksheet and content review process.

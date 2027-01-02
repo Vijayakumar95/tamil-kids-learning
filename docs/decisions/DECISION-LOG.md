@@ -169,3 +169,31 @@ Record durable product decisions here. Each entry should include date, decision,
 - **Decision:** Provide parents with useful, descriptive information about activity participation, interests, concepts explored, observed thinking approaches, support used, and progress across experiences.
 - **Rationale:** Parents may use concrete observations to understand a child's learning experiences and decide how to support or revisit concepts at home.
 - **Implication:** Distinguish parent-provided notes from system-recorded interactions. Tie observations about thinking approaches to concrete activity examples. Observations may inform future suggestions but must not create fixed learning paths or ability labels. Do not provide IQ, intelligence, aptitude, developmental, or performance scores; rankings; grades; percentiles; or comparisons. Parents should be able to edit, disregard, and delete their observations. Keep data limited and consistent with the project's privacy principles.
+
+## D-031 — Activity-specific graduated support mechanics
+
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Apply the four-level support framework through activity-specific, pre-authored mechanics: independent thinking, small hint, larger hint or guided example, and answer reveal or demonstration.
+- **Rationale:** A common framework provides consistency while allowing listening, story, sequencing, classification, maze, social-scenario, and concept-learning activities to use different forms of support.
+- **Implication:** A genuine opportunity to engage is the normal gateway to the first hint. The platform selects suitable support using activity-specific rules. No universal attempt count or timer is approved. Accessibility needs, parent assistance, and visible distress may justify support without the normal sequence. Answer reveal is a valid learning experience, not failure. Open-ended activities must preserve multiple reasonable responses.
+
+## D-032 — Pre-authored hint content and Tamil-first authoring
+
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Author and review activity prompts, hints, narration, visual guidance, demonstrations, answer explanations, and response handling before a child starts a session. Use conversational Tamil as the primary language, permitting natural Tamil-English code-mixing where useful.
+- **Rationale:** Predictable, reviewed content is more appropriate for the initial child-facing experience than relying on live AI generation during gameplay.
+- **Implication:** Hints must have defined support levels, purposes, trigger conditions, and suitable follow-up interactions. Multiple approved hints may exist at the same support level. Tamil-speaking parent or educator review is required before release. No live AI-generated child-facing instructions, hints, answers, or explanations are required in the initial version.
+
+## D-033 — Separated parent observations and system-recorded progress
+
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Maintain a distinction between limited system-recorded activity interactions and optional parent-provided observations. Use these records to provide descriptive parent progress and optional future activity suggestions.
+- **Rationale:** Parents need useful visibility into activities and concepts explored without turning interaction history into an assessment or inferred child profile.
+- **Implication:** Record participation, concepts, observable interaction approaches, and relevant support events where justified. Retain actual child responses only in selected activities where they provide meaningful parent-facing value. Parent notes support optional categories and free text and may be edited, disregarded, or deleted. Suggestions remain optional and contextual. Do not infer intelligence, aptitude, personality, mental state, diagnosis, or developmental status. Do not create scores, rankings, grades, percentiles, streaks, or comparisons.
+
+## D-034 — Local-first child profiles, retention, and deletion
+
+- **Status:** Accepted — 2027-01-02
+- **Decision:** The first-version direction is local-device storage with separate child profiles for children sharing a device. A profile may use a name or nickname, a changeable built-in illustrated avatar, and optional age information. No online account or separate parent gate is required in the initial product direction.
+- **Rationale:** Separate profiles allow each child's activity history and parent observations to remain distinct without requiring an online account or external storage.
+- **Implication:** Do not require a full legal name, child photograph, or date of birth. Retain limited activity records and parent observations until parent deletion, profile deletion, or reset. Provide individual activity-record deletion where supported, individual observation deletion, profile deletion, and complete progress reset. A complete reset must also clear information used for future suggestions. Keep parent notes and progress details out of ordinary child activity screens. Research observations remain separate, anonymised, and subject to explicit project-owner approval. Cloud storage or sync may be researched after the product is ready and tested, but requires a separate privacy and security decision.

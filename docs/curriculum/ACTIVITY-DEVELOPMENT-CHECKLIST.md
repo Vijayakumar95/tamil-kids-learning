@@ -178,7 +178,7 @@ Before marking any item complete:
 
 # Stage 3 — Adaptive Learning Engine
 
-**Stage 3 status:** Decision direction for Items 11–17 approved by the project owner on 2027-01-02. Documentation verified against repository commit `c9d2fd8e23fe399ed8fae9bae6ba39e695dfc745`. Activity-specific support thresholds, hint content, and observation-data details remain to be specified.
+**Stage 3 status:** Product direction for Items 11–17 approved by the project owner on 2027-01-02. Support mechanics, hint-content authoring, parent-observation categories, and child-profile direction are documented. Exact activity-specific triggers, technical schemas, and implementation details for storage, retention, and deletion remain to be specified and verified.
 
 ## 11. Define responses to correct answers
 
@@ -216,12 +216,17 @@ Before marking any item complete:
 - [x] Support may include hints, simpler examples, visual clues, rephrasing, and demonstrations.
 - [x] Do not require every activity to use every support type.
 - [x] Preserve the child's opportunity to think and respond independently.
-- [x] Allow the child to request help.
-- [x] Make answer reveal unavailable initially; it may become available after appropriate opportunities to think and receive smaller forms of support.
-- [x] Do not impose one identical support sequence on every activity.
-- [ ] Define the exact availability and presentation of each support level for individual activities.
-- [ ] Define reusable hint-content and support metadata formats.
-- [ ] Decide activity-specific attempt thresholds, if any; no universal attempt count has been approved.
+- [x] Allow the child to request help, with an initial-opportunity guardrail.
+- [x] Make answer reveal unavailable initially in the normal sequence; allow it after appropriate opportunities for thinking and smaller support.
+- [x] Allow immediate demonstration where appropriate, including accessibility needs, explicit requests, and concept-learning experiences.
+- [x] Let the platform select the next suitable support using pre-authored activity-specific rules.
+- [x] Avoid a universal attempt count or timer.
+- [x] Define family-level support intentions for all seven activity families.
+- [x] Approve reusable hint-content authoring direction, including conversational Tamil and natural Tamil-English code-mixing.
+- [x] Require pre-authored and reviewed content rather than live AI-generated child-facing hints during sessions.
+- [ ] Define exact activity-specific support triggers and transition conditions.
+- [ ] Author and review actual prompts, hints, narration, visuals, demonstrations, and answer explanations for each activity.
+- [ ] Define final content metadata and reusable content templates.
 
 ## 14. Handle repeated unsuccessful attempts
 
@@ -230,11 +235,13 @@ Before marking any item complete:
 - [x] Offer the option to pause, take a break, try another activity, or finish.
 - [x] Do not automatically reduce the activity's difficulty; use supportive options first.
 - [x] Treat answer reveal or demonstration as a valid learning experience, not a failure.
-- [x] Retain useful, limited interaction observations where appropriate so parents can understand what support was offered and may choose to revisit the concept.
+- [x] Retain only useful, limited interaction observations where appropriate.
 - [x] Distinguish recorded observations from conclusions about the child's ability.
 - [x] Do not interpret difficulty as a diagnosis or fixed ability.
-- [ ] Define the minimum interaction metadata needed for this behaviour.
-- [ ] Define activity-specific rules for moving between support options.
+- [x] Define the common support framework and family-level support intentions.
+- [ ] Define activity-specific conditions for identifying a meaningful attempt and moving between support options.
+- [ ] Define the minimum event metadata needed to implement and explain those transitions.
+- [ ] Define how accessibility exceptions and parent assistance are represented in activity-specific behaviour.
 
 ## 15. Define curiosity-driven follow-ups
 
@@ -259,19 +266,27 @@ Before marking any item complete:
 ## 17. Define parent observations that may influence future activities
 
 - [x] Allow parents to see useful information about activities the child explores, chooses, revisits, skips, or stops.
-- [x] Include contextual observations about topics and concepts the child appears interested in.
-- [x] Include concrete examples of observed thinking approaches, such as sorting, noticing, predicting, suggesting alternatives, and explaining.
+- [x] Include contextual observations about topics and concepts explored.
+- [x] Include concrete examples of observed interaction approaches where supported by actual activity interactions.
 - [x] Include relevant support history, such as hints, rephrasing, visual clues, simpler examples, demonstrations, and parent help.
 - [x] Distinguish parent-provided notes from system-recorded interactions.
 - [x] Allow descriptive progress over time without scores, rankings, or developmental ratings.
-- [x] Allow parent observations to inform future suggestions without creating fixed learning paths or ability labels.
-- [x] Allow parents to edit, disregard, and delete their observations.
-- [x] Do not infer or label intelligence, aptitude, personality, mental state, diagnosis, or developmental status.
-- [x] Keep observations limited to information that is useful to parents and consistent with the project's privacy principles.
-- [x] Do not use performance scores, rankings, percentiles, grades, response-time scores, streaks, or comparisons.
-- [ ] Define the exact parent-observation fields and retention rules.
-- [ ] Define how parent observations and system-recorded interactions are stored and deleted.
-- [ ] Obtain repository verification for the Stage 3 documentation.
+- [x] Allow observations to inform optional future suggestions without creating fixed learning paths or ability labels.
+- [x] Allow parents to add, view, edit, disregard, and delete their observations.
+- [x] Allow optional categories and free-text parent notes.
+- [x] Retain actual child responses only in selected activities where justified.
+- [x] Avoid inferring intelligence, aptitude, personality, mental state, diagnosis, or developmental status.
+- [x] Avoid performance scores, rankings, percentiles, grades, response-time scores, streaks, or comparisons.
+- [x] Define parent-observation fields and system-recorded information categories.
+- [x] Define local-first retention and deletion direction.
+- [x] Define separate child profiles with name or nickname, changeable illustrated avatar, and optional age information.
+- [x] Keep research observations separate from runtime progress information.
+- [ ] Define exact system-event and parent-observation schemas, including field types and validation.
+- [ ] Define exact activity-response retention decisions.
+- [ ] Define technical profile separation and local storage architecture.
+- [ ] Define and test deletion behaviour, including removal of information used for future suggestions.
+- [ ] Define final parent-facing data disclosure based on the verified implementation.
+- [ ] Verify Stage 3 documentation against the resulting repository commit.
 
 ---
 
@@ -512,11 +527,15 @@ Use this section as work is completed.
 | Date | Stage / Item | Decision or change | Documentation updated | Verified by | Open follow-up |
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-02 | Stage 1 | Approved hybrid architecture; 13 initial dimensions; six starter mappings; provisional SA-07; attention as a cross-cutting principle | Activity taxonomy, learning dimensions, checklist, Calm Interaction Standard, Decision Log | Project owner | Continue Stage 2 progression work |
-| 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Repository review against commit `7b06020b1cbf4bc8faef1cf6e90a8285627d47e5` | None identified at approval |
-| 2027-01-02 | Stage 3 | Approved decision direction for correct answers, unexpected answers, support levels, repeated difficulty, curiosity follow-ups, child controls, and parent observations | Activity Development Checklist, Decision Log, Parent Progress and Controls, Privacy and Data Decisions | Repository review against commit `c9d2fd8e23fe399ed8fae9bae6ba39e695dfc745` | Activity-specific support mechanics, reusable hint format, observation fields, and retention rules |
+| 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Repository review against commit "7b06020b1cbf4bc8faef1cf6e90a8285627d47e5" | None identified at approval |
+| 2027-01-02 | Stage 3 — initial decisions | Approved correct-answer feedback, unexpected-answer handling, graduated support, repeated-difficulty handling, curiosity follow-ups, child controls, and parent observations | Activity Development Checklist, Decision Log, Parent Progress and Controls | Repository review against commit "c9d2fd8e23fe399ed8fae9bae6ba39e695dfc745" | Further support, content, observation, and privacy specifications |
+| 2027-01-02 | Stage 3 — support and content | Approved activity-specific support mechanics and pre-authored hint-content authoring standard, including conversational Tamil and natural Tamil-English code-mixing | Activity-Specific Support Mechanics, Hint Content Authoring Standard, Decision Log, Activity Development Checklist | Pending repository verification | Exact activity triggers and transitions; authoring and review of actual activity content |
+| 2027-01-02 | Stage 3 — parent observations and profiles | Approved parent-observation fields, separate system and parent records, descriptive progress, local-first direction, deletion controls, and separate child profiles with optional age information | Parent Observation Data Specification, Data Retention and Child Profiles, Parent Progress and Controls, Privacy and Data Decisions, Decision Log, Activity Development Checklist | Pending repository verification | Technical schemas, local storage, profile separation, retention implementation, and deletion testing |
 
 # Current Priority
 
-- [ ] **Stage 3 documentation:** Update the approved Stage 3 decisions in the repository and verify the resulting commit.
-- [ ] **Stage 3 remaining specifications:** Define activity-specific support mechanics, reusable hint content, parent-observation fields, and retention rules.
-- [ ] Move to Stage 4 only after the Stage 3 documentation has been reviewed and verified.
+- [ ] Stage 3 technical specifications: Define activity-specific support triggers and transitions, exact event and observation schemas, activity-response retention, profile separation, and local storage architecture.
+- [ ] Stage 3 content authoring: Create and review actual activity prompts, expected and alternative responses, Tamil text, narration, hints, visual guidance, demonstrations, answer explanations, and follow-up content.
+- [ ] Stage 3 privacy implementation: Define retention and deletion mechanics, including profile deletion and complete reset of information used for future suggestions.
+- [ ] Verify all Stage 3 documentation against the resulting repository commit.
+- [ ] Move to Stage 4 only after remaining Stage 3 specifications are resolved or explicitly deferred and approved.

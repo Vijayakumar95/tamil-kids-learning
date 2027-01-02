@@ -43,3 +43,78 @@ Reduce the number of objects, shorten the instruction, use familiar vocabulary, 
 - Patterns: create a repeating pattern with household objects.
 
 Offline play is an invitation, not homework.
+
+## 6. Supporting learning progression
+
+The purpose of parent support is to make an activity understandable and comfortable while allowing the child to think independently.
+
+Activities may offer Easier, Core, and Exploratory variations. These are ways to adapt the activity experience, not labels for children.
+
+A parent may:
+- Help the child understand an instruction.
+- Offer a familiar example.
+- Reduce the number of choices.
+- Provide a small hint.
+- Invite another approach.
+- Connect the activity to a familiar everyday experience.
+
+A parent should not:
+- Push the child towards a harder variation.
+- Assume that one successful response demonstrates mastery.
+- Treat repetition as a lack of progress.
+- Compare the child's responses with another child's.
+- Continue an activity when the child wants to stop.
+
+## 7. Supporting repeated experiences
+
+Repeating an activity is a valid form of learning and enjoyment.
+
+Parents can support repetition by:
+- Allowing the child to revisit familiar activities.
+- Introducing a different example only when it adds value.
+- Asking an optional question about a new detail.
+- Connecting an activity with a real-life experience.
+- Allowing the child to choose whether to explore further.
+
+Do not introduce novelty simply to keep the child engaged.
+
+## 8. Responding without pressure
+
+| Situation | Suggested parent response |
+|---|---|
+| Child explores independently | Observe and allow time |
+| Child asks for the answer | Offer a small hint |
+| Child makes a mistake | Encourage another approach without criticism |
+| Child gives an unexpected answer | Ask how the child arrived at the idea |
+| Child becomes frustrated | Offer reassurance, help, or a break |
+| Child completes an activity | Appreciate the thinking process |
+| Child wants to repeat | Allow repetition |
+| Child wants to stop | End calmly |
+
+## 9. Suggested conversational Tamil prompts
+
+Use natural, encouraging language. These are examples and may be adapted to the family's home vocabulary.
+
+- "நீ என்ன கவனிச்ச?"
+- "இன்னொரு வழியில் முயற்சி பண்ணலாமா?"
+- "அப்படி நினைக்க என்ன காரணம்?"
+- "வேற என்ன நடக்கலாம்?"
+- "நான் கொஞ்சம் உதவி செய்யட்டுமா?"
+- "நமக்கு இன்னொரு தடவை முயற்சி செய்யலாமே!"
+- "இப்போ ஓய்வு எடுக்கலாமா?"
+
+Avoid turning these prompts into a compulsory question sequence. A child may respond through speech, gestures, pointing, drawing, arranging, or demonstration.
+
+## 10. Parent observations
+
+Parents may notice and record:
+- What interested the child.
+- Whether the child explored independently or with support.
+- What strategies the child tried.
+- Whether the child explained or demonstrated an idea.
+- Whether the child wanted to repeat the activity.
+- What might be worth exploring next.
+
+These observations are contextual notes, not grades, developmental assessments, or permanent descriptions of the child.
+
+Do not infer broad abilities from one activity or one session.

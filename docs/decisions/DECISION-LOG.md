@@ -91,3 +91,33 @@ Record durable product decisions here. Each entry should include date, decision,
 - **Decision:** Retain the approved 13 initial learning dimensions. Keep early number sense outside this initial framework for later subject-specific consideration.
 - **Rationale:** A subject area does not automatically need to become a general learning dimension.
 - **Implication:** Early number sense may remain in the broader activity catalogue but must not be treated as an approved initial learning dimension.
+
+## D-018 — Three-form learning progression model
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Describe learning engagement through three flexible forms: Explore, Connect, and Extend. Explore involves encountering, noticing, or responding to an example; Connect involves relating, comparing, recalling, or explaining; Extend involves exploring alternatives, predicting, changing an approach, or applying an idea in another context.
+- **Rationale:** These forms provide a shared way to describe the thinking invited by activities without assigning children fixed levels.
+- **Implication:** The forms are not age bands, developmental milestones, or a mandatory sequence. Children may engage in different forms across dimensions and move in either direction.
+
+## D-019 — Easier, Core, and Exploratory activity variations
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Use Easier, Core, and Exploratory as flexible ways to adapt an activity experience. Easier improves accessibility, Core provides the intended balanced experience, and Exploratory invites deeper or broader thinking.
+- **Rationale:** Meaningful variations can support different contexts and participation needs without creating separate child categories.
+- **Implication:** Variations are not a mandatory difficulty ladder or performance reward. Children may begin with any appropriate variation, repeat, or return to another variation. Not every activity needs all three immediately.
+
+## D-020 — Progression across repeated experiences
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Treat repetition as valuable. Activities may be revisited through familiar experiences, meaningful variations, deeper thinking, and real-world connections.
+- **Rationale:** Familiarity and repetition can support comfortable exploration. New challenges should add meaningful value rather than being introduced merely to create novelty.
+- **Implication:** Do not force increased difficulty, assume mastery after one successful response, or treat repeated activity choices as lack of progress.
+
+## D-021 — Progression without pressure
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Progression must not depend on scores, speed, completion counts, automatic unlocking, or fixed child rankings.
+- **Rationale:** The platform should encourage thinking and exploration without turning learning into performance or comparison.
+- **Implication:** Support hints, clarification, alternative examples, repetition, pause, skip, and stop. Interpret responses in context and never infer stable ability from one response or session.
+
+## D-022 — Parent guidance for learning progression
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Provide optional parent guidance before, during, and after activities. Encourage observation, supportive hints, open-ended conversation, and qualitative reflection.
+- **Rationale:** Parents can help make experiences accessible while preserving the child's opportunity to think and respond independently.
+- **Implication:** Parent guidance must not turn activities into tests. Accept verbal and non-verbal responses, respect child choice, and describe observations without grades, rankings, or developmental claims.

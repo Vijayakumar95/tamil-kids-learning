@@ -115,61 +115,64 @@ Before marking any item complete:
 - [x] Confirm no global child levels, ability rankings, or scores are implied.
 - [x] Approve Stage 1.
 
-**Documentation follow-up:** Apply and verify the approved changes across the taxonomy, learning dimensions, activity checklist, Calm Interaction Standard, and Decision Log.
-
 ---
 
 # Stage 2 — Learning Progression
 
 ## 6. Define progression for every learning dimension
 
-For each dimension:
+- [x] Define Explore, Connect, and Extend as flexible forms of engagement.
+- [x] Describe each form across all 13 initial learning dimensions.
+- [x] Confirm these forms are design descriptions, not child levels or age bands.
+- [x] Allow children to move between forms in either direction.
+- [x] Recognise verbal, non-verbal, visual, and practical response modes.
+- [x] Account for familiarity, context, fatigue, language, and available support.
+- [x] Confirm that asking for help, pausing, and stopping are valid.
+- [x] Avoid interpreting one response as a permanent measure of capability.
 
-- [ ] Describe early, developing, and exploratory forms of engagement without assigning child labels.
-- [ ] Define observable signs that a variation may be ready to become more or less challenging.
-- [ ] Define multiple valid response styles.
-- [ ] Avoid interpreting one response as a permanent measure of capability.
-- [ ] Identify when a child may benefit from repetition rather than escalation.
+## 7. Define easier, core, and exploratory activity variations
 
-## 7. Define easier, core, and exploratory variations
+- [x] Define Easier as making participation more accessible.
+- [x] Define Core as the intended balanced learning experience.
+- [x] Define Exploratory as inviting deeper or broader thinking.
+- [x] Preserve the same central activity purpose across variations.
+- [x] Separate changes in content, response mode, pacing, and support.
+- [x] Confirm that variations are not child labels or a mandatory difficulty ladder.
+- [x] Allow a child to begin with any appropriate variation.
+- [x] Confirm that every activity does not need all three variations immediately.
 
-For each activity and relevant dimension:
+## 8. Define progression across repeated experiences
 
-- [ ] Define an easier variation.
-- [ ] Define a core variation.
-- [ ] Define an exploratory variation.
-- [ ] Ensure each variation preserves the same playful purpose.
-- [ ] Ensure “easier” does not become patronising or restrictive.
-- [ ] Ensure “exploratory” does not become a test or reward for performance.
-- [ ] Define content changes, response changes, pacing changes, and support changes separately.
+- [x] Recognise repetition as valuable in its own right.
+- [x] Allow familiar activities to be revisited without forced novelty.
+- [x] Define meaningful variation through stories, objects, settings, and examples.
+- [x] Invite deeper thinking through explanations, predictions, and alternatives.
+- [x] Support transfer of ideas to familiar real-world contexts.
+- [x] Avoid assuming mastery from one successful response.
+- [x] Allow child interest to guide repetition and further exploration.
 
-## 8. Define movement between variations
+## 9. Define progression without pressure
 
-- [ ] Define signals for offering a simpler variation.
-- [ ] Define signals for continuing the same variation.
-- [ ] Define signals for offering an exploratory variation.
-- [ ] Allow children to decline, repeat, pause, or choose another activity.
-- [ ] Define how parent choice can override automated suggestions.
-- [ ] Ensure variation movement is reversible and non-punitive.
+- [x] Avoid performance-based progression and automatic unlocking.
+- [x] Avoid scores, speed, completion counts, and ranking.
+- [x] Define respectful responses to correct, unexpected, and incomplete answers.
+- [x] Support hints, clarification, simplification, and alternative examples.
+- [x] Allow repetition, pause, skip, and stop without penalty.
+- [x] Use contextual observations rather than fixed ability judgements.
+- [x] Avoid interpreting a single response or session as stable capability.
 
-## 9. Define how the platform offers a new challenge
+## 10. Define learning progression and parent guidance
 
-- [ ] Identify evidence that may justify a new challenge.
-- [ ] Include sustained interest and curiosity, not only correct answers.
-- [ ] Include independent strategy use where observable.
-- [ ] Include signs of boredom, repetition requests, or child-led extension.
-- [ ] Avoid single-attempt or single-session conclusions.
-- [ ] Define confidence thresholds cautiously and transparently.
-- [ ] Define how the platform phrases suggestions in a calm, optional way.
+- [x] Define parent guidance before, during, and after activities.
+- [x] Encourage observation before intervention.
+- [x] Provide optional hints instead of immediately giving answers.
+- [x] Encourage explanations without turning them into compulsory tests.
+- [x] Define supportive responses to mistakes, frustration, and requests for help.
+- [x] Provide qualitative observations rather than grades or scores.
+- [x] Keep parent participation optional and non-judgmental.
+- [x] Approve Stage 2.
 
-## 10. Prevent fixed global levels and scores
-
-- [ ] Confirm no global child level is displayed or inferred.
-- [ ] Confirm no single ability score is produced.
-- [ ] Keep adaptation contextual to an activity, response pattern, and moment.
-- [ ] Define how progress is described to parents without ranking the child.
-- [ ] Review terminology for hidden score-like language.
-- [ ] Obtain project approval for Stage 2.
+**Stage 2 status:** Approved by project owner on 2027-01-02. Documentation update pending repository commit and verification.
 
 ---
 
@@ -475,7 +478,8 @@ Use this section as work is completed.
 | Date | Stage / Item | Decision or change | Documentation updated | Verified by | Open follow-up |
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-02 | Stage 1 | Approved hybrid architecture; 13 initial dimensions; six starter mappings; provisional SA-07; attention as a cross-cutting principle | Activity taxonomy, learning dimensions, checklist, Calm Interaction Standard, Decision Log | Project owner | Continue Stage 2 progression work |
+| 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Pending repository verification | None identified at approval |
 
 # Current Priority
 
-- [ ] **Stage 2, Item 6:** Define progression for every learning dimension.
+- [ ] **Stage 3, Item 11:** Define responses to correct answers.

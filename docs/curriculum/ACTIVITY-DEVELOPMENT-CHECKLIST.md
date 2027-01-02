@@ -172,72 +172,106 @@ Before marking any item complete:
 - [x] Keep parent participation optional and non-judgmental.
 - [x] Approve Stage 2.
 
-**Stage 2 status:** Approved by project owner on 2027-01-02. Documentation update pending repository commit and verification.
+**Stage 2 status:** Approved by project owner on 2027-01-02. Documentation verified against repository commit `7b06020b1cbf4bc8faef1cf6e90a8285627d47e5`.
 
 ---
 
 # Stage 3 — Adaptive Learning Engine
 
+**Stage 3 status:** Decision direction for Items 11–17 approved by the project owner on 2027-01-02. Documentation update and repository verification pending. Activity-specific support thresholds, hint content, and observation-data details remain to be specified.
+
 ## 11. Define responses to correct answers
 
-- [ ] Define acknowledgment language that is specific and non-evaluative.
-- [ ] Offer optional follow-up questions when curiosity is present.
-- [ ] Avoid excessive praise, speed pressure, or point-based feedback.
-- [ ] Define when to extend an idea rather than increase difficulty.
-- [ ] Support multiple correct answers where the activity allows them.
+- [x] Acknowledge a correct response gently and specifically, in context.
+- [x] Acknowledge a correct choice without requiring the child to explain it.
+- [x] Acknowledge a valid part of an incomplete explanation without overstating what the child has demonstrated.
+- [x] Where useful, acknowledge the thinking approach without assuming reasoning that was not expressed or observed.
+- [x] Accept multiple valid answers wherever the activity allows them.
+- [x] Use natural concept reinforcement for factual concept-learning experiences rather than turning every interaction into a quiz.
+- [x] Offer curiosity-driven follow-up questions only when relevant and optional.
+- [x] Avoid excessive praise, points, speed pressure, and performance rewards.
+- [x] Do not automatically increase difficulty after a correct response.
+- [ ] Define reusable feedback-language patterns and activity-specific examples.
 
 ## 12. Define responses to unexpected answers
 
-- [ ] Distinguish incorrect, incomplete, unclear, creative, and off-topic answers.
-- [ ] Define respectful clarification prompts.
-- [ ] Preserve alternative reasoning when it is meaningful.
-- [ ] Avoid framing unexpected answers as failure.
-- [ ] Define when the system should ask the child to explain rather than correct them.
+- [x] Treat an unexpected answer as an opportunity to understand the child's response, not automatically as a wrong answer.
+- [x] Distinguish alternative valid answers, imaginative answers, incomplete answers, possible misconceptions, unclear answers, and off-topic responses.
+- [x] Accept alternative valid answers.
+- [x] Invite the child to explain their thinking where useful, without making explanation compulsory.
+- [x] Address a likely misconception gently by adding or clarifying information.
+- [x] Use rephrasing, simpler Tamil, familiar examples, and visual clues where useful.
+- [x] Avoid repeatedly asking the same question when the child is not responding.
+- [x] Allow the child to move on, pause, or stop.
+- [x] Do not assume that an unexpected answer necessarily indicates misunderstanding.
+- [ ] Define activity-specific examples for ambiguous and unusual responses.
 
 ## 13. Define hint and support levels
 
-- [ ] Define a graduated support model.
-- [ ] Define each support level’s purpose and wording.
-- [ ] Include repetition, rephrasing, visual cueing, narrowing choices, modelling, and shared play where appropriate.
-- [ ] Confirm supports preserve child agency.
-- [ ] Define when supports should be optional rather than automatic.
-- [ ] Create a reusable hint-content format.
+- [x] Define four graduated support levels:
+  1. Independent thinking and attempts.
+  2. A small hint.
+  3. A larger hint or guided example.
+  4. Answer reveal or demonstration where appropriate.
+- [x] Support may include hints, simpler examples, visual clues, rephrasing, and demonstrations.
+- [x] Do not require every activity to use every support type.
+- [x] Preserve the child's opportunity to think and respond independently.
+- [x] Allow the child to request help.
+- [x] Make answer reveal unavailable initially; it may become available after appropriate opportunities to think and receive smaller forms of support.
+- [x] Do not impose one identical support sequence on every activity.
+- [ ] Define the exact availability and presentation of each support level for individual activities.
+- [ ] Define reusable hint-content and support metadata formats.
+- [ ] Decide activity-specific attempt thresholds, if any; no universal attempt count has been approved.
 
 ## 14. Handle repeated unsuccessful attempts
 
-- [ ] Define what counts as repeated difficulty without treating it as a diagnosis.
-- [ ] Define when to offer a hint, simplify, replay, pause, switch, or stop.
-- [ ] Define gentle exit language.
-- [ ] Avoid looping the same prompt indefinitely.
-- [ ] Preserve dignity and interest when an activity is paused.
-- [ ] Define what limited interaction information may be retained for future adaptation.
+- [x] Do not repeat the same prompt indefinitely.
+- [x] Offer a different hint, rephrasing, a simpler example, or a demonstration where appropriate.
+- [x] Offer the option to pause, take a break, try another activity, or finish.
+- [x] Do not automatically reduce the activity's difficulty; use supportive options first.
+- [x] Treat answer reveal or demonstration as a valid learning experience, not a failure.
+- [x] Retain useful, limited interaction observations where appropriate so parents can understand what support was offered and may choose to revisit the concept.
+- [x] Distinguish recorded observations from conclusions about the child's ability.
+- [x] Do not interpret difficulty as a diagnosis or fixed ability.
+- [ ] Define the minimum interaction metadata needed for this behaviour.
+- [ ] Define activity-specific rules for moving between support options.
 
 ## 15. Define curiosity-driven follow-ups
 
-- [ ] Identify signals of curiosity, elaboration, and child-led questioning.
-- [ ] Create follow-up prompt patterns.
-- [ ] Ensure follow-ups remain optional and brief.
-- [ ] Allow imaginative and divergent answers.
-- [ ] Define when not to interrupt flow with another question.
+- [x] Keep follow-up questions relevant, brief, and optional.
+- [x] Allow natural connections across subjects and everyday concepts.
+- [x] Explain concepts in simple, understandable, age-appropriate language.
+- [x] Treat topics and experiences a child appears interested in as contextual and revisable observations, not permanent preferences.
+- [x] Avoid interrupting an activity with unnecessary questions.
+- [x] Allow the child to continue, ignore a follow-up, or stop.
+- [ ] Define reusable follow-up patterns and activity-specific examples.
 
 ## 16. Define simplify, replay, pause, skip, and stop rules
 
-- [ ] Define child-initiated controls.
-- [ ] Define system-suggested options.
-- [ ] Define parent-initiated controls.
-- [ ] Ensure stopping is always acceptable.
-- [ ] Define calm transition language for each option.
-- [ ] Ensure no negative consequence follows a skip or stop.
+- [x] Make simplify, replay, pause, skip, and stop available as appropriate to the activity.
+- [x] Break suggestions may be offered, but must remain optional.
+- [x] Treat a skipped or stopped activity as incomplete, not failed.
+- [x] Allow the child to return to an activity later.
+- [x] Ensure no negative consequence follows a pause, skip, or stop.
+- [x] Use calm, neutral language when an activity is paused, skipped, or ended.
+- [ ] Define the exact control presentation and transition behaviour for each activity.
 
 ## 17. Define parent observations that may influence future activities
 
-- [ ] List appropriate parent-provided observations.
-- [ ] Define how parent observations are distinguished from system observations.
-- [ ] Define which observations can influence activity suggestions.
-- [ ] Define consent, visibility, editing, and deletion expectations.
-- [ ] Maintain the approved anonymised observation policy.
-- [ ] Avoid collecting unnecessary sensitive information.
-- [ ] Obtain project approval for Stage 3.
+- [x] Allow parents to see useful information about activities the child explores, chooses, revisits, skips, or stops.
+- [x] Include contextual observations about topics and concepts the child appears interested in.
+- [x] Include concrete examples of observed thinking approaches, such as sorting, noticing, predicting, suggesting alternatives, and explaining.
+- [x] Include relevant support history, such as hints, rephrasing, visual clues, simpler examples, demonstrations, and parent help.
+- [x] Distinguish parent-provided notes from system-recorded interactions.
+- [x] Allow descriptive progress over time without scores, rankings, or developmental ratings.
+- [x] Allow parent observations to inform future suggestions without creating fixed learning paths or ability labels.
+- [x] Allow parents to edit, disregard, and delete their observations.
+- [x] Do not infer or label intelligence, aptitude, personality, mental state, diagnosis, or developmental status.
+- [x] Keep observations limited to information that is useful to parents and consistent with the project's privacy principles.
+- [x] Do not use performance scores, rankings, percentiles, grades, response-time scores, streaks, or comparisons.
+- [ ] Define the exact parent-observation fields and retention rules.
+- [ ] Define how parent observations and system-recorded interactions are stored and deleted.
+- [ ] Obtain repository verification for the Stage 3 documentation.
 
 ---
 
@@ -478,8 +512,11 @@ Use this section as work is completed.
 | Date | Stage / Item | Decision or change | Documentation updated | Verified by | Open follow-up |
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-02 | Stage 1 | Approved hybrid architecture; 13 initial dimensions; six starter mappings; provisional SA-07; attention as a cross-cutting principle | Activity taxonomy, learning dimensions, checklist, Calm Interaction Standard, Decision Log | Project owner | Continue Stage 2 progression work |
-| 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Pending repository verification | None identified at approval |
+| 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Repository review against commit `7b06020b1cbf4bc8faef1cf6e90a8285627d47e5` | None identified at approval |
+| 2027-01-02 | Stage 3 | Approved decision direction for correct answers, unexpected answers, support levels, repeated difficulty, curiosity follow-ups, child controls, and parent observations | Activity Development Checklist, Decision Log, Parent Progress and Controls, Privacy and Data Decisions | Pending repository verification | Activity-specific support mechanics, reusable hint format, observation fields, and retention rules |
 
 # Current Priority
 
-- [ ] **Stage 3, Item 11:** Define responses to correct answers.
+- [ ] **Stage 3 documentation:** Update the approved Stage 3 decisions in the repository and verify the resulting commit.
+- [ ] **Stage 3 remaining specifications:** Define activity-specific support mechanics, reusable hint content, parent-observation fields, and retention rules.
+- [ ] Move to Stage 4 only after the Stage 3 documentation has been reviewed and verified.

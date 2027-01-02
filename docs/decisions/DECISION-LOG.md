@@ -121,3 +121,51 @@ Record durable product decisions here. Each entry should include date, decision,
 - **Decision:** Provide optional parent guidance before, during, and after activities. Encourage observation, supportive hints, open-ended conversation, and qualitative reflection.
 - **Rationale:** Parents can help make experiences accessible while preserving the child's opportunity to think and respond independently.
 - **Implication:** Parent guidance must not turn activities into tests. Accept verbal and non-verbal responses, respect child choice, and describe observations without grades, rankings, or developmental claims.
+
+## D-023 — Contextual and non-evaluative correct-answer feedback
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Acknowledge correct responses gently, specifically, and in context. Acknowledge a correct choice without requiring an explanation. Where an explanation is incomplete, acknowledge the valid part without overstating what the child has demonstrated.
+- **Rationale:** Feedback should help the child understand the experience without turning the interaction into a performance test.
+- **Implication:** Accept multiple valid answers where appropriate. Use thinking-focused acknowledgement only when the child's thinking is actually expressed or observed. Avoid excessive praise, points, speed pressure, and automatic difficulty increases. Factual concept-learning experiences should reinforce concepts naturally rather than always using quiz-style feedback.
+
+## D-024 — Respectful handling of unexpected answers
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Treat unexpected answers as opportunities to understand a child's response rather than automatically marking them wrong.
+- **Rationale:** Children's responses may be imaginative, incomplete, alternative, unclear, or based on a different interpretation of the prompt.
+- **Implication:** Accept alternative valid answers. Invite explanations where useful but do not require them. Clarify possible misconceptions gently using rephrasing, simpler Tamil, familiar examples, or visual clues. Avoid repeatedly asking the same question. Allow the child to move on, pause, or stop.
+
+## D-025 — Support Before Solution
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Use a graduated support approach that gives the child an opportunity to think independently before offering progressively more assistance.
+- **Rationale:** Support should help a child continue learning while preserving opportunities for independent thinking.
+- **Implication:** The four support levels are independent thinking and attempts, a small hint, a larger hint or guided example, and answer reveal or demonstration where appropriate. A revealed or demonstrated answer is a valid learning experience, not a failure.
+
+## D-026 — Activity-specific hint and answer-reveal availability
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Answer reveal should not be enabled initially. It may become available after the child has had appropriate opportunities to think and receive smaller forms of support.
+- **Rationale:** Immediate answer reveal may remove an opportunity to explore, while withholding it indefinitely may create unnecessary frustration.
+- **Implication:** The availability and sequence of support options may vary by activity. No universal attempt count, timer, or fixed unlock threshold has been approved. Exact mechanics remain activity-specific.
+
+## D-027 — Repeated difficulty and adaptive support
+- **Status:** Accepted — 2027-01-02
+- **Decision:** When a child experiences repeated difficulty, offer a different form of support rather than repeating the same prompt indefinitely.
+- **Rationale:** Rephrasing, simpler examples, visual clues, demonstrations, breaks, and alternative activities may make an experience more accessible.
+- **Implication:** Do not automatically downgrade difficulty or treat difficulty as a diagnosis or fixed ability. Allow pause, another activity, answer reveal where appropriate, or stopping. Retain only useful and limited interaction observations needed for parent understanding or future support, subject to privacy decisions.
+
+## D-028 — Curiosity-driven follow-ups and contextual interests
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Offer brief, relevant, optional follow-ups that can connect an activity to another concept or everyday experience. Treat apparent interests as contextual and revisable observations.
+- **Rationale:** Curiosity can create opportunities to explore ideas beyond the immediate activity without forcing a question-and-answer sequence.
+- **Implication:** Do not interrupt the child's flow with unnecessary questions. Do not turn observed interests into permanent preference labels or inferred psychological traits.
+
+## D-029 — Incomplete activity state and child choice
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Simplify, replay, pause, skip, and stop should be available as appropriate. A skipped or stopped activity is incomplete, not failed.
+- **Rationale:** Children should be able to control participation without penalty or pressure to finish.
+- **Implication:** The child may return later. Break suggestions remain optional. No negative consequence, failure message, or performance penalty should follow a pause, skip, or stop.
+
+## D-030 — Parent-facing learning observations and descriptive progress
+- **Status:** Accepted — 2027-01-02
+- **Decision:** Provide parents with useful, descriptive information about activity participation, interests, concepts explored, observed thinking approaches, support used, and progress across experiences.
+- **Rationale:** Parents may use concrete observations to understand a child's learning experiences and decide how to support or revisit concepts at home.
+- **Implication:** Distinguish parent-provided notes from system-recorded interactions. Tie observations about thinking approaches to concrete activity examples. Observations may inform future suggestions but must not create fixed learning paths or ability labels. Do not provide IQ, intelligence, aptitude, developmental, or performance scores; rankings; grades; percentiles; or comparisons. Parents should be able to edit, disregard, and delete their observations. Keep data limited and consistent with the project's privacy principles.

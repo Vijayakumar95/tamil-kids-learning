@@ -178,7 +178,7 @@ Before marking any item complete:
 
 # Stage 3 — Adaptive Learning Engine
 
-**Stage 3 status:** Decision direction for Items 11–17 approved by the project owner on 2027-01-02. Documentation update and repository verification pending. Activity-specific support thresholds, hint content, and observation-data details remain to be specified.
+**Stage 3 status:** Decision direction for Items 11–17 approved by the project owner on 2027-01-02. Documentation verified against repository commit `c9d2fd8e23fe399ed8fae9bae6ba39e695dfc745`. Activity-specific support thresholds, hint content, and observation-data details remain to be specified.
 
 ## 11. Define responses to correct answers
 
@@ -513,7 +513,7 @@ Use this section as work is completed.
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-02 | Stage 1 | Approved hybrid architecture; 13 initial dimensions; six starter mappings; provisional SA-07; attention as a cross-cutting principle | Activity taxonomy, learning dimensions, checklist, Calm Interaction Standard, Decision Log | Project owner | Continue Stage 2 progression work |
 | 2027-01-02 | Stage 2 | Approved Explore/Connect/Extend progression; Easier/Core/Exploratory variations; repeated-experience principles; progression without pressure; parent guidance | Learning Progression Model, Activity Development Checklist, Parent Co-play Guide, Decision Log | Repository review against commit `7b06020b1cbf4bc8faef1cf6e90a8285627d47e5` | None identified at approval |
-| 2027-01-02 | Stage 3 | Approved decision direction for correct answers, unexpected answers, support levels, repeated difficulty, curiosity follow-ups, child controls, and parent observations | Activity Development Checklist, Decision Log, Parent Progress and Controls, Privacy and Data Decisions | Pending repository verification | Activity-specific support mechanics, reusable hint format, observation fields, and retention rules |
+| 2027-01-02 | Stage 3 | Approved decision direction for correct answers, unexpected answers, support levels, repeated difficulty, curiosity follow-ups, child controls, and parent observations | Activity Development Checklist, Decision Log, Parent Progress and Controls, Privacy and Data Decisions | Repository review against commit `c9d2fd8e23fe399ed8fae9bae6ba39e695dfc745` | Activity-specific support mechanics, reusable hint format, observation fields, and retention rules |
 
 # Current Priority
 

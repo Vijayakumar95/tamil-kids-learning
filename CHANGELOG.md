@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-02 — Activity development tracking
+- Added the activity development checklist for agents and contributors to track architecture, progression, activity refinement, review, and implementation-readiness work.
+- Linked the checklist from README and agent handoff guidance.
+- Corrected the Round 1 flashlight-memory reference to the classification activity (SA-04).
+
 ## 2027-01-02 — Round 1 observations and learning framework
 - Added the first family observation record for all six starter activity families.
 - Added proposed learning dimensions, learning progression model, and activity design framework.

@@ -13,6 +13,7 @@ A calm, Tamil-first, parent-supported learning experience for young children.
 - [Starter Activity Round 1 Observations](docs/research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md)
 - [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md)
 - [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md), [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md), and [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md)
+- [Activity Development Checklist](docs/curriculum/ACTIVITY-DEVELOPMENT-CHECKLIST.md)
 
 Anonymised, project-owner-approved family observation records may be retained here for authorised collaborating agents. Do not add identifying details, original child photographs, or recordings.
 
@@ -54,6 +55,7 @@ The six starter activity families have completed a first informal family explora
 - [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md)
 - [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md)
 - [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md)
+- [Activity Development Checklist](docs/curriculum/ACTIVITY-DEVELOPMENT-CHECKLIST.md)
 
 ### 3. Interaction Standards and Accessibility
 
@@ -125,6 +127,7 @@ Before proposing a new activity:
 
 - Follow the [Reusable Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md).
 - Review the [Activity Quality Checklist](docs/standards/ACTIVITY-QUALITY-CHECKLIST.md).
+- Use the [Activity Development Checklist](docs/curriculum/ACTIVITY-DEVELOPMENT-CHECKLIST.md) to track architecture, progression, activity-library, review, and design follow-up.
 - Follow the Calm Interaction Standard.
 - Check Tamil language and narration requirements.
 - Consider accessibility and privacy.

@@ -9,8 +9,9 @@ Mandatory entry point for any AI agent or contributor continuing this repository
 4. [Child Observation Profile](docs/parent/CHILD-OBSERVATION-PROFILE.md) and [Round 1 Observations](docs/research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md).
 5. [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md).
 6. [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md), [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md), and [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md).
-7. [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md).
-8. Read specialist standards linked from README before changing related content.
+7. [Activity Development Checklist](docs/curriculum/ACTIVITY-DEVELOPMENT-CHECKLIST.md).
+8. [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md).
+9. Read specialist standards linked from README before changing related content.
 
 ## Current state
 - Calm, Tamil-first, parent-supported learning platform for young children.
@@ -37,8 +38,9 @@ Use Research finding, Design implication, Design hypothesis, Family observation,
 ## Continuation workflow
 1. Fetch and read the latest README, changelog, decision log, and relevant specialist documents.
 2. Update the source document first, then maintain cross-links and status in README/decision log/changelog.
-3. For each activity exploration, record activity/version, context without identifying details, the child's response, adult support, confusion/frustration/enjoyment signals, and proposed changes. Do not score. Keep parent-reported observations distinct from direct observations and other evidence types.
-4. Seek Tamil-speaking caregiver/educator and early-childhood educator review; a family trial alone is not broad validation.
-5. Do not begin coding until activity decisions are documented and the project owner explicitly approves a phase change.
+3. Use the Activity Development Checklist to track work; leave decisions pending until explicitly confirmed and documented.
+4. For each activity exploration, record activity/version, context without identifying details, the child's response, adult support, confusion/frustration/enjoyment signals, and proposed changes. Do not score. Keep parent-reported observations distinct from direct observations and other evidence types.
+5. Seek Tamil-speaking caregiver/educator and early-childhood educator review; a family trial alone is not broad validation.
+6. Do not begin coding until activity decisions are documented and the project owner explicitly approves a phase change.
 
 Use focused commits, descriptive messages, relative links, and current file/tree SHAs. Do not overwrite concurrent user changes. Keep proposed, observed, reviewed, and approved statuses distinct.

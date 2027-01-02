@@ -6,7 +6,90 @@
 
 Activities should invite the child to notice, wonder, try, compare, explain, revise, and conclude. Do not reduce every activity to selecting one predetermined answer.
 
-## 2. Activity families
+## 2. Approved learning architecture
+
+The curriculum uses a hybrid architecture:
+
+- **Learning dimensions** describe the kinds of thinking and engagement an activity invites.
+- **Activity families** describe the experiences through which children explore that thinking.
+- **Individual learning experiences** are the specific stories, prompts, scenarios, visual concept lessons, and variations within a family.
+
+An activity family is not a learning dimension. A family may invite multiple dimensions, and a dimension may appear across multiple families.
+
+Mappings express design intentions. They do not guarantee learning outcomes and must never be interpreted as scores, rankings, or permanent descriptions of a child.
+
+Each activity should have one primary learning dimension and up to two or three secondary dimensions. Do not map every possible dimension to every activity.
+
+### Approved initial activity families
+
+| ID | Activity family | Core experience | Primary dimension | Secondary dimensions |
+|---|---|---|---|---|
+| SA-01 | Listen and Discover | Listen to clues or instructions and discover something | Listening and Comprehension | Observation and Attention; Memory and Recall; Curiosity and Inquiry |
+| SA-02 | Story Detective | Listen to a story, notice clues, predict, and explain | Inference and Cause-and-Effect Reasoning | Listening and Comprehension; Creative Thinking and Imagination; Empathy and Perspective-Taking |
+| SA-03 | Remember and Arrange | Recall and arrange familiar events or information | Sequencing and Temporal Reasoning | Memory and Recall; Observation and Attention; Communication and Explanation |
+| SA-04 | Find the Connection | Group, match, compare, and identify relationships | Classification and Relational Reasoning | Observation and Attention; Flexible Thinking; Memory and Recall |
+| SA-05 | Little Explorer Maze | Explore routes and plan a path | Planning and Spatial Reasoning | Flexible Thinking; Persistence and Self-Regulation with Support; Observation and Attention |
+| SA-06 | What Would You Do? | Explore everyday social and practical situations | Empathy and Perspective-Taking | Inference and Cause-and-Effect Reasoning; Creative Thinking and Imagination; Communication and Explanation |
+| SA-07 | Wonder & Discover | Explore how things work through short visual concept stories | Curiosity and Inquiry | Listening and Comprehension; Observation and Attention; Communication and Explanation |
+
+SA-07 is a provisional new family. It has not been part of the six-family Round 1 observation.
+
+### Reverse mapping: learning dimensions to activity families
+
+| Learning dimension | Families that may invite it |
+|---|---|
+| Curiosity and Inquiry | SA-01, SA-07 |
+| Observation and Attention | SA-01, SA-03, SA-04, SA-05, SA-07 |
+| Listening and Comprehension | SA-01, SA-02, SA-07 |
+| Memory and Recall | SA-01, SA-03, SA-04 |
+| Sequencing and Temporal Reasoning | SA-03 |
+| Classification and Relational Reasoning | SA-04 |
+| Flexible Thinking | SA-04, SA-05 |
+| Inference and Cause-and-Effect Reasoning | SA-02, SA-06 |
+| Planning and Spatial Reasoning | SA-05 |
+| Creative Thinking and Imagination | SA-02, SA-06 |
+| Communication and Explanation | SA-03, SA-06, SA-07 |
+| Persistence and Self-Regulation with Support | SA-05 |
+| Empathy and Perspective-Taking | SA-02, SA-06 |
+
+These are family-level mappings. A particular activity may invite fewer dimensions than its family-level mapping suggests. Review mappings at individual activity level.
+
+### Wonder & Discover — concept-learning experience
+
+Wonder & Discover introduces children to everyday concepts and natural phenomena through short, visually supported, Tamil-first stories.
+
+Possible topics include:
+
+- Plant growth and caring for plants.
+- Rain, water movement, and drainage.
+- Light and shadows.
+- Electricity and everyday electrical safety.
+- Thunderstorms and weather.
+- Animals, habitats, and nature.
+
+A concept story should:
+
+- Introduce one central idea.
+- Use a small number of clear visual scenes.
+- Include concise narration and natural pauses.
+- Allow listening and observing without requiring an answer.
+- Offer optional questions rather than compulsory quizzes.
+- Provide replay, pause, and parent-assisted alternatives.
+- Connect to real-world observation or simple offline exploration when useful.
+
+Do not gate concept access behind milestones or performance. Map dimensions to each concept only where the content genuinely invites them.
+
+### Progressive activity-library expansion
+
+Expand the library progressively:
+
+1. Refine the six starter families and develop meaningful variations.
+2. Develop and review Wonder & Discover.
+3. Add new families only when they provide a genuinely distinct experience or learning opportunity.
+
+A new story, object, theme, or setting does not automatically require a new family. Prefer meaningful variations within existing families where appropriate.
+
+## 3. Broader activity catalogue
 
 | Family | Core experience | Skills invited | Modalities |
 |---|---|---|---|
@@ -35,7 +118,9 @@ Activities should invite the child to notice, wonder, try, compare, explain, rev
 
 Chess is optional enrichment, not a core prerequisite or promised cognitive intervention.
 
-## 3. Skill map
+**Scope note:** Early number sense is retained as a possible future subject area in the broader activity catalogue. It is not part of the initial 13 learning dimensions or an approved initial starter-family focus. Revisit it during a later subject-specific curriculum expansion.
+
+## 4. Skill map
 
 Track skills separately; do not collapse them into one “brain score”:
 - Receptive language and listening.
@@ -53,7 +138,7 @@ Track skills separately; do not collapse them into one “brain score”:
 - Creative ideation and alternative solutions.
 - Persistence and emotional recovery with support.
 
-## 4. Difficulty dimensions
+## 5. Difficulty dimensions
 
 Increase one major demand at a time where practical.
 
@@ -72,7 +157,7 @@ Increase one major demand at a time where practical.
 
 Do not increase visual clutter, time pressure, or motor precision as difficulty mechanisms.
 
-## 5. Provisional progression bands
+## 6. Provisional progression bands
 
 These are design bands, not age labels or mandatory linear levels.
 
@@ -85,7 +170,7 @@ These are design bands, not age labels or mandatory linear levels.
 
 A child may explore different bands across skill areas. Do not lock all skills to one global level.
 
-## 6. Adaptive progression policy
+## 7. Adaptive progression policy
 
 - Start from a clear, familiar example.
 - Observe comprehension and support needed; one response is not a stable ability measure.
@@ -97,14 +182,14 @@ A child may explore different bands across skill areas. Do not lock all skills t
 - Accept multiple sensible answers in open-ended tasks.
 - Do not show scores, ranks, or age-based comparisons.
 
-## 7. Reusable activity specification
+## 8. Reusable activity specification
 
 Every activity documents activity ID/family, learning intention, prerequisites/vocabulary, child-facing Tamil prompt and alternatives, narration/replay, visual assets/interaction, response modes, acceptable alternatives, feedback/hint ladder, difficulty variants, accessibility, parent support, likely confusion points, offline extension, evidence rationale/limits, and observation/revision history.
 
-## 8. Variation and content quality
+## 9. Variation and content quality
 
 Variation should change meaningful content, not simply shuffle colours. Reuse a reasoning structure with different familiar animals, routines, routes, or sorting attributes. Avoid culturally unfamiliar assumptions and vocabulary-dependent traps.
 
-## 9. Curriculum validation gate
+## 10. Curriculum validation gate
 
 Before expanding the activity bank: validate Tamil prompt, review with an educator, check calm/accessibility/parent standards, run small usability observation, and record research findings separately from hypotheses.

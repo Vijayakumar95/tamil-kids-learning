@@ -25,6 +25,16 @@ This standard translates “calm and non-stimulating” into reviewable product 
 - **SHOULD:** Start with concise spoken Tamil supported by a simple visual cue.
 - **MUST NOT:** Automatically advance before the child has had a reasonable opportunity to respond.
 
+### Meaningful attention and pacing
+
+- **MUST:** Give the child reasonable time to observe, listen, and think before advancing.
+- **MUST NOT:** Use reels-style rapid scene changes, constant novelty, or rapid task switching as engagement mechanisms.
+- **MUST NOT:** Autoplay the next activity or concept story.
+- **MUST:** Allow the child to pause, replay, or finish without pressure.
+- **SHOULD:** Use gradual visual storytelling and natural pauses.
+- **SHOULD:** Encourage offline exploration at natural stopping points.
+- **MUST NOT:** Treat longer screen time or longer sessions as evidence of better attention.
+
 ## 3. Feedback
 
 - **MUST:** Use calm, specific, non-judgemental feedback.

@@ -6,13 +6,16 @@
 
 ## Current architecture decision
 
-- [x] **Proposed direction:** Hybrid curriculum architecture.
-  - Maintain a **learning-dimension framework** describing the kinds of thinking the product encourages.
-  - Maintain an **activity-family framework** describing what children do and experience.
-  - Connect the two through explicit mappings rather than treating either structure as subordinate.
-- [ ] Confirm the hybrid architecture as the project decision.
-- [ ] Add the decision to the decision log after confirmation.
-- [ ] Update the curriculum documentation to state the distinction consistently.
+- [x] **Hybrid curriculum architecture — accepted.**
+  - Learning dimensions describe the kinds of thinking and engagement the product invites.
+  - Activity families describe the experiences through which children explore that thinking.
+  - Individual activities have explicit primary and secondary dimension mappings.
+  - One activity may invite multiple dimensions; one dimension may appear across multiple families.
+  - These mappings describe design intentions, not guaranteed learning outcomes or child ability.
+- [x] Progressive activity-library expansion accepted.
+- [x] Wonder & Discover accepted as a provisional seventh activity family.
+- [x] Sustained, meaningful attention accepted as a cross-cutting product and curriculum principle.
+- [x] Early number sense deferred from the initial 13 learning dimensions.
 
 ## Delivery rules for every checklist item
 
@@ -32,116 +35,87 @@ Before marking any item complete:
 
 ## 1. Reconcile activity taxonomy with learning dimensions
 
-- [ ] Review the current activity-family taxonomy.
-- [ ] Review the learning-dimensions framework.
-- [ ] Identify duplicate concepts, unclear labels, and terminology conflicts.
-- [ ] Confirm the distinction:
-  - [ ] Activity family = what the child does.
-  - [ ] Learning dimension = the kind of thinking the activity invites.
-- [ ] Confirm that one activity can involve multiple learning dimensions.
-- [ ] Confirm that one learning dimension can be explored through multiple activity families.
-- [ ] Define the relationship and mapping rules between the two structures.
-- [ ] Update the taxonomy and learning-dimensions documents with aligned language.
-- [ ] Record the final architecture decision.
+- [x] Review the activity-family taxonomy.
+- [x] Review the learning-dimensions framework.
+- [x] Identify duplicate concepts, unclear labels, and terminology conflicts.
+- [x] Confirm activity family = what the child does and experiences.
+- [x] Confirm learning dimension = the kind of thinking the activity invites.
+- [x] Confirm that one activity can involve multiple dimensions.
+- [x] Confirm that one dimension can be explored through multiple families.
+- [x] Agree hybrid architecture and explicit mapping rules.
+- [x] Add Wonder & Discover as a provisional seventh family.
+- [x] Establish progressive library expansion.
+- [x] Record attention as a cross-cutting principle.
 
 ## 2. Define every learning dimension precisely
 
-For each learning dimension:
-
-- [ ] Define its meaning in child-friendly educational terms.
-- [ ] Explain why it matters for the curriculum.
-- [ ] List observable examples in activities.
-- [ ] Define boundaries: what belongs and does not belong in the dimension.
-- [ ] Identify closely related dimensions that may be confused with it.
-- [ ] State how the dimension should not be interpreted as a fixed ability score.
-- [ ] Identify accessible ways children may express this type of thinking.
-
-Suggested dimension review list:
-
-- [ ] Listening
-- [ ] Attention
-- [ ] Memory
-- [ ] Language and comprehension
-- [ ] Observation
-- [ ] Classification
-- [ ] Reasoning
-- [ ] Inference
-- [ ] Spatial reasoning
-- [ ] Planning
-- [ ] Flexible thinking
-- [ ] Imagination and creativity
-- [ ] Curiosity, persistence, empathy, or other documented dimensions
+- [x] Agree all 13 initial learning dimensions.
+- [x] Agree their meaning and intended educational purpose.
+- [x] Agree observable examples and distinctions.
+- [x] Confirm that dimensions are not child scores, rankings, or developmental labels.
+- [x] Confirm accessible verbal and non-verbal response paths.
+- [x] Defer early number sense to a later subject-specific expansion.
 
 ## 3. Map the six starter activities
 
-For each starter activity:
-
-- [ ] Identify one or more primary learning dimensions.
-- [ ] Identify secondary learning dimensions.
-- [ ] Explain why each mapping is appropriate.
-- [ ] Identify dimensions that are intentionally not central to the activity.
-- [ ] Confirm that the activity remains understandable and enjoyable rather than overloaded.
-- [ ] Add the mapping to the activity documentation.
+- [x] Agree primary and secondary dimensions for all six starter families.
+- [x] Review the mapping rationale and avoid overloading activities.
+- [x] Account for Round 1 observations.
+- [x] Preserve alternative responses and child-led approaches.
 
 ### SA-01 — Listen and Discover
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate spoken-instruction, attention, observation, and memory opportunities.
-- [ ] Account for the five-part spoken-instruction observation from Round 1.
+- [x] Primary: Listening and Comprehension.
+- [x] Secondary: Observation and Attention; Memory and Recall; Curiosity and Inquiry.
 
 ### SA-02 — Story Detective
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate story comprehension, memory, inference, and language opportunities.
+- [x] Primary: Inference and Cause-and-Effect Reasoning.
+- [x] Secondary: Listening and Comprehension; Creative Thinking and Imagination; Empathy and Perspective-Taking.
 
 ### SA-03 — Remember and Arrange
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate sequence memory, ordering, observation, and flexible correction opportunities.
-- [ ] Account for the missing-item sequence observation from Round 1.
+- [x] Primary: Sequencing and Temporal Reasoning.
+- [x] Secondary: Memory and Recall; Observation and Attention; Communication and Explanation.
 
 ### SA-04 — Find the Connection
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate classification, observation, reasoning, and alternative-answer opportunities.
-- [ ] Account for the flashlight-memory classification observation from Round 1.
+- [x] Primary: Classification and Relational Reasoning.
+- [x] Secondary: Observation and Attention; Flexible Thinking; Memory and Recall.
 
 ### SA-05 — Little Explorer Maze
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate spatial reasoning, planning, persistence, and flexible thinking opportunities.
-- [ ] Include the clarified maze-support approach.
+- [x] Primary: Planning and Spatial Reasoning.
+- [x] Secondary: Flexible Thinking; Persistence and Self-Regulation with Support; Observation and Attention.
 
 ### SA-06 — What Would You Do?
 
-- [ ] Map primary dimensions.
-- [ ] Map secondary dimensions.
-- [ ] Validate reasoning, imagination, empathy, language, and multiple-solution opportunities.
+- [x] Primary: Empathy and Perspective-Taking.
+- [x] Secondary: Inference and Cause-and-Effect Reasoning; Creative Thinking and Imagination; Communication and Explanation.
 
 ## 4. Identify gaps and overlaps
 
-- [ ] Check whether every learning dimension appears in more than one activity family where appropriate.
-- [ ] Check whether any activity family lacks a clear learning purpose.
-- [ ] Identify dimensions represented too narrowly or too frequently.
-- [ ] Identify overlapping terms that should be merged, renamed, or clearly separated.
-- [ ] Identify important missing dimensions.
-- [ ] Decide whether missing dimensions belong in the initial scope or a later phase.
-- [ ] Record exclusions and the rationale for them.
+- [x] Review representation of all 13 dimensions.
+- [x] Identify dimensions that are cross-cutting.
+- [x] Confirm that repeated dimension appearances across families are acceptable.
+- [x] Confirm that every activity should have one primary intention and no more than two or three secondary dimensions.
+- [x] Defer early number sense from the initial dimension framework.
+- [x] Distinguish concept-learning experiences from cognitive activity families.
+- [x] Record Wonder & Discover as a separate concept-learning family.
+- [x] Agree attention as a cross-cutting principle, not an additional dimension.
 
 ## 5. Finalise the learning architecture
 
-- [ ] Produce a final activity-family to learning-dimension matrix.
-- [ ] Produce a learning-dimension to activity-family matrix.
-- [ ] Define rules for adding future activities.
-- [ ] Define rules for adding or changing learning dimensions.
-- [ ] Confirm the architecture does not imply global child levels or ability rankings.
-- [ ] Review for clear, consistent language across documents.
-- [ ] Obtain project approval for Stage 1.
+- [x] Approve the hybrid architecture.
+- [x] Approve the 13 initial learning dimensions.
+- [x] Approve the six starter activity mappings.
+- [x] Approve the provisional Wonder & Discover family and its initial mapping.
+- [x] Define rules for adding future activities and families.
+- [x] Define rules for adding or changing learning dimensions.
+- [x] Confirm no global child levels, ability rankings, or scores are implied.
+- [x] Approve Stage 1.
+
+**Documentation follow-up:** Apply and verify the approved changes across the taxonomy, learning dimensions, activity checklist, Calm Interaction Standard, and Decision Log.
 
 ---
 
@@ -266,7 +240,7 @@ For each activity and relevant dimension:
 
 # Stage 4 — Activity Library
 
-## Shared checklist for every starter activity
+## Shared checklist for every activity and concept-learning experience
 
 - [ ] Confirm the educational purpose and primary dimensions.
 - [ ] Define target interaction and child choice points.
@@ -341,6 +315,19 @@ For each activity and relevant dimension:
 - [ ] Create a review and evidence template.
 - [ ] Define metadata for activity family, dimensions, age appropriateness, response mode, support needs, and content status.
 - [ ] Define metadata for language version and reviewer status.
+
+## 24A. Develop SA-07 — Wonder & Discover
+
+- [ ] Define the concept-learning purpose and content boundaries.
+- [ ] Create short visual concept-story structures.
+- [ ] Define Tamil narration, vocabulary, and visual storytelling.
+- [ ] Define observation pauses and optional curiosity prompts.
+- [ ] Define replay, pause, mute, and parent-assisted alternatives.
+- [ ] Create concept topics such as plants, rain, drainage, light, and weather.
+- [ ] Check factual accuracy and age-appropriate explanations.
+- [ ] Include offline exploration where useful.
+- [ ] Avoid compulsory quizzes and performance gates.
+- [ ] Review each concept's learning-dimension mapping individually.
 
 ## 25. Create Tamil prompts, alternatives, and hints
 
@@ -487,8 +474,8 @@ Use this section as work is completed.
 
 | Date | Stage / Item | Decision or change | Documentation updated | Verified by | Open follow-up |
 | --- | --- | --- | --- | --- | --- |
-| 2027-01-02 | Stage 1, Item 1 | Hybrid architecture proposed: separate but connected learning-dimension and activity-family frameworks | To confirm and document | Pending | Confirm project decision |
+| 2027-01-02 | Stage 1 | Approved hybrid architecture; 13 initial dimensions; six starter mappings; provisional SA-07; attention as a cross-cutting principle | Activity taxonomy, learning dimensions, checklist, Calm Interaction Standard, Decision Log | Project owner | Continue Stage 2 progression work |
 
 # Current Priority
 
-- [ ] **Stage 1, Item 1:** Confirm the hybrid architecture decision and document the reconciliation rules between activity families and learning dimensions.
+- [ ] **Stage 2, Item 6:** Define progression for every learning dimension.

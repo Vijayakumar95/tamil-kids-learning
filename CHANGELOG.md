@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02 — Round 1 observations and learning framework
+- Added the first family observation record for all six starter activity families.
+- Added proposed learning dimensions, learning progression model, and activity design framework.
+- Recorded that Round 2 is optional and not a blocker for curriculum design.
+- Updated agent guidance to follow the project owner's approved anonymised-observation policy.
+
 ## 2026-12-30 — Agent handoff and starter activity exploration
 - Added `AGENTS.md` as the continuation/agent entry point.
 - Added the six-family starter activity validation plan.

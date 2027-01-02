@@ -1,11 +1,13 @@
 # Starter Activity Validation Plan
 
-**Status:** Proposed starter set — ready for informal family exploration; not validated curriculum or software specification.  
-**Phase:** Phase 1 — documentation and child-led activity exploration.  
-**Related:** [Child Observation Plan](../research/CHILD-OBSERVATION-PLAN.md), [Activity Template](ACTIVITY-TEMPLATE.md).
+**Status:** First informal family exploration completed; activity refinement pending. These observations do not validate the curriculum or software specification.  
+**Phase:** Phase 1 — documentation, learning framework, and activity refinement.  
+**Related:** [Child Observation Plan](../research/CHILD-OBSERVATION-PLAN.md), [Round 1 Observations](../research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md), [Activity Template](ACTIVITY-TEMPLATE.md).
 
 ## Purpose
 Explore six activity families with caregiver participation before building software or expanding the activity library. Learn whether the child understands the invitation, enjoys the experience, has room to think, and can recover from confusion with suitable support. This is usability exploration, not an intelligence test or developmental assessment.
+
+The first informal family exploration is complete and documented in the [Round 1 observation record](../research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md). Round 2 was not completed and is optional; it is not a blocker for proceeding to learning-framework design and activity refinement.
 
 ## Starter set
 
@@ -54,9 +56,7 @@ Try one or two activities in a sitting, not all six at once. Keep the experience
 Suggested order: SA-01, SA-02, SA-04, SA-03, SA-05, SA-06. This is a convenient sequence, not a difficulty ranking. Follow the child's interest and mood.
 
 ## Observation record
-For each attempt, record activity ID/version and date/context without identifying details; the child's first response and whether the invitation was understood; what was noticed, asked, predicted, or tried; support offered; what happened after a hint/replay/example; enjoyment, confusion, or frustration signals; whether the child chose to continue, pause, or stop; and what should change next time. Keep detailed child-specific records outside this public repository. Share only general, non-identifying design implications here.
-
-Do not record scores, rank performance, or infer intelligence. Distinguish spontaneous responses from adult-prompted responses.
+For each attempt, record activity ID/version and date/context without identifying details; the child's first response and whether the invitation was understood; what was noticed, asked, predicted, or tried; support offered; what happened after a hint/replay/example; enjoyment, confusion, or frustration signals; whether the child chose to continue, pause, or stop; and what should change next time. Keep observations anonymised and distinguish parent reports from direct trial observations. Do not record scores, rank performance, or infer intelligence. Distinguish spontaneous responses from adult-prompted responses.
 
 ## Readiness and limits
 A positive family trial means only that an activity may be worth refining. Before broader use, obtain Tamil-speaking caregiver/educator review and early-childhood educator review; check calm interaction, accessibility, and privacy; and record evidence rationale and limits. One child's trial is not broad validation.

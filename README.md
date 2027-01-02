@@ -7,11 +7,14 @@ A calm, Tamil-first, parent-supported learning experience for young children.
 - [Agent handoff instructions](AGENTS.md)
 - [Project Principles](docs/PROJECT-PRINCIPLES.md)
 - [Decision Log](docs/decisions/DECISION-LOG.md) and [Open Decisions](docs/decisions/OPEN-DECISIONS.md)
+- [Child Observation Profile](docs/parent/CHILD-OBSERVATION-PROFILE.md)
 - [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md)
 - [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md)
+- [Starter Activity Round 1 Observations](docs/research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md)
 - [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md)
+- [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md), [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md), and [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md)
 
-Child-specific observation profiles are not published in this public repository. Use only general, non-identifying design implications in shared project documentation.
+Anonymised, project-owner-approved family observation records may be retained here for authorised collaborating agents. Do not add identifying details, original child photographs, or recordings.
 
 ## Purpose
 
@@ -34,9 +37,7 @@ The platform should offer playful opportunities to develop language, listening, 
 
 **Phase 1 — Research, standards, documentation, and small-scale activity exploration**
 
-The current focus is to establish the educational foundation, define interaction standards, validate Tamil language choices, and explore a small set of activities with caregiver participation.
-
-Six activity families are proposed for informal exploration. They are not validated curriculum or software requirements. No application implementation is authorised yet.
+The six starter activity families have completed a first informal family exploration. Observations are provisional, are not a developmental assessment or broad validation, and are used as cautious design input. The next focus is the learning framework and activity refinement. No application implementation is authorised yet.
 
 ## Documentation Map
 
@@ -50,6 +51,9 @@ Six activity families are proposed for informal exploration. They are not valida
 - [Activity Taxonomy and Progression](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md)
 - [Reusable Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md)
 - [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md)
+- [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md)
+- [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md)
+- [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md)
 
 ### 3. Interaction Standards and Accessibility
 
@@ -68,6 +72,7 @@ Six activity families are proposed for informal exploration. They are not valida
 
 - [Parent Co-play Guide](docs/parent/PARENT-CO-PLAY-GUIDE.md)
 - [Parent Progress and Controls](docs/parent/PARENT-PROGRESS-AND-CONTROLS.md)
+- [Child Observation Profile](docs/parent/CHILD-OBSERVATION-PROFILE.md)
 - [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md)
 
 ### 6. Research and Evidence
@@ -75,6 +80,7 @@ Six activity families are proposed for informal exploration. They are not valida
 - [Foundation Research](docs/research/FOUNDATION-RESEARCH.md)
 - [Evidence Register](docs/research/EVIDENCE-REGISTER.md)
 - [Open Research Questions](docs/research/RESEARCH-QUESTIONS.md)
+- [Starter Activity Round 1 Observations](docs/research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md)
 
 ### 7. UX and Design
 
@@ -124,7 +130,7 @@ Before proposing a new activity:
 - Consider accessibility and privacy.
 - Document parent support and an offline equivalent.
 
-Keep research findings, design hypotheses, and family observations separate. Do not publish child-specific observation profiles or identifying details in this public repository; share only general, non-identifying design implications.
+Keep research findings, design hypotheses, and family observations separate. Anonymised family observation records explicitly approved by the project owner may be kept in this repository for authorised collaborating agents. Do not add the child's name, face-identifiable photographs, recordings, transcripts, school, precise location, or identifying family details.
 
 Do not introduce implementation code while the project remains in Phase 1 unless the project owner explicitly approves a phase change.
 
@@ -132,4 +138,4 @@ Do not introduce implementation code while the project remains in Phase 1 unless
 
 **Current status: Phase 1 — Research, documentation, and small-scale activity exploration**
 
-The educational foundation and documentation structure are established. The next priority is informal exploration of the proposed starter activities, followed by appropriate review before UI design and software implementation begin.
+The educational foundation and documentation structure are established. The next priority is refining the learning framework and starter activities, followed by appropriate review before UI design and software implementation begin.

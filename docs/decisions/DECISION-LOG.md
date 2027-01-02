@@ -51,7 +51,13 @@ Record durable product decisions here. Each entry should include date, decision,
 - **Implication:** Never use completion pressure, penalties, or persistence scores.
 
 ## D-011 — Family observations and starter activity exploration
-- **Status:** Proposed; pending exploration and review
-- **Decision:** Use family input only as provisional guidance for exploring six starter activity families; it is not a developmental assessment or broad validation.
+- **Status:** Accepted direction; broader validation pending
+- **Decision:** Use family input as provisional guidance for exploring six starter activity families; it is not a developmental assessment or broad validation. Anonymised family observation records explicitly approved by the project owner may be retained in this repository for authorised collaborating agents.
 - **Rationale:** Small-scale exploration can identify usability questions but cannot establish general suitability or learning effects.
-- **Implication:** Keep child-specific records private and publish only general, non-identifying design implications. Seek educator and Tamil-language review before broader claims.
+- **Implication:** Keep records anonymised and provisional. Do not add identifying details or original child photographs/recordings. Seek educator and Tamil-language review before broader claims.
+
+## D-012 — Round 1 observations inform the learning framework
+- **Status:** Accepted direction; broader validation pending
+- **Decision:** Use the completed six-family Round 1 exploration as provisional input to learning dimensions, progression, adaptive support, and activity specifications.
+- **Rationale:** The first exploration provides concrete examples of child responses and parent support across listening, story reasoning, sequencing, classification, maze exploration, and everyday scenarios.
+- **Implication:** Do not require Round 2 before proceeding. Do not treat one child's observations as developmental assessment or broad validation. Keep evidence types distinct.

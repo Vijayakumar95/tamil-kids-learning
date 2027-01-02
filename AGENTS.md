@@ -6,20 +6,22 @@ Mandatory entry point for any AI agent or contributor continuing this repository
 1. [README](README.md) — purpose, phase, non-goals, documentation map.
 2. [Project Principles](docs/PROJECT-PRINCIPLES.md) — north star, principles, roadmap, evidence language.
 3. [Decision Log](docs/decisions/DECISION-LOG.md) and [Open Decisions](docs/decisions/OPEN-DECISIONS.md).
-4. [Child Observation Plan](docs/research/CHILD-OBSERVATION-PLAN.md).
+4. [Child Observation Profile](docs/parent/CHILD-OBSERVATION-PROFILE.md) and [Round 1 Observations](docs/research/STARTER-ACTIVITY-ROUND-1-OBSERVATIONS.md).
 5. [Starter Activity Validation Plan](docs/curriculum/STARTER-ACTIVITY-VALIDATION-PLAN.md).
-6. [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md).
-7. Read specialist standards linked from README before changing related content.
+6. [Learning Dimensions](docs/curriculum/LEARNING-DIMENSIONS.md), [Learning Progression Model](docs/curriculum/LEARNING-PROGRESSION-MODEL.md), and [Activity Design Framework](docs/curriculum/ACTIVITY-DESIGN-FRAMEWORK.md).
+7. [Activity Taxonomy](docs/curriculum/ACTIVITY-TAXONOMY-AND-PROGRESSION.md) and [Activity Template](docs/curriculum/ACTIVITY-TEMPLATE.md).
+8. Read specialist standards linked from README before changing related content.
 
 ## Current state
 - Calm, Tamil-first, parent-supported learning platform for young children.
 - North star: help children think, observe, question, reason, and arrive at their own conclusions.
-- Phase 1: research, documentation, standards, and small-scale activity exploration.
+- Phase 1: research, documentation, standards, and learning-framework refinement following an informal first family exploration.
 - No application code or UI implementation is authorised yet.
-- Six starter activity families are proposed for informal family exploration, not validated curriculum or software requirements.
-- Family observations are provisional input, not a developmental assessment. Do not publish child-specific profiles or identifying details in this public repository.
+- Six starter activity families have completed one informal family exploration. These observations are provisional, not a developmental assessment, validated curriculum, or software requirements.
 
-## Evidence labels
+## Observation and evidence policy
+Anonymised family observation records explicitly approved by the project owner may be kept in this repository for collaborating agents. Do not add the child's name, face-identifiable photographs, recordings, transcripts, school, precise location, or identifying family details. Keep observations provisional; do not infer diagnosis, intelligence, developmental status, or generalisable findings. Distinguish parent-reported observations, direct trial observations, research findings, and design hypotheses.
+
 Use Research finding, Design implication, Design hypothesis, Family observation, Trial observation, and Open question accurately. Never turn an observation into a diagnosis, age norm, intelligence claim, or generalisable finding.
 
 ## Working rules
@@ -29,13 +31,13 @@ Use Research finding, Design implication, Design hypothesis, Family observation,
 - Touch-only response must be possible; speech input is not required.
 - Accept multiple sensible answers in open-ended activities.
 - Encourage curiosity, effort, independent choices, supported persistence, patience, and empathy without coercion.
-- Separate spontaneous responses from adult-prompted responses.
-- Keep child-specific observation records private. Never add names, photos, recordings, transcripts, school, location, or other identifying details to this public repository. Publish only general, non-identifying design implications when appropriate.
+- Separate spontaneous child responses from adult-prompted responses.
+- Do not add identifying personal data or original child photographs / recordings to this public repository.
 
 ## Continuation workflow
 1. Fetch and read the latest README, changelog, decision log, and relevant specialist documents.
 2. Update the source document first, then maintain cross-links and status in README/decision log/changelog.
-3. For activity exploration, keep detailed child-specific records outside this public repository. If sharing a summary, use only non-identifying, general design implications; distinguish spontaneous responses from adult-prompted responses and do not score.
+3. For each activity exploration, record activity/version, context without identifying details, the child's response, adult support, confusion/frustration/enjoyment signals, and proposed changes. Do not score. Keep parent-reported observations distinct from direct observations and other evidence types.
 4. Seek Tamil-speaking caregiver/educator and early-childhood educator review; a family trial alone is not broad validation.
 5. Do not begin coding until activity decisions are documented and the project owner explicitly approves a phase change.
 
